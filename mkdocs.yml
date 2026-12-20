@@ -1,0 +1,73 @@
+site_name: 宝石笔记
+site_description: 彩色宝石的学习笔记：市场、鉴别与工具
+site_url: https://allenblade21.github.io/gem-portfolio/
+repo_url: https://github.com/allenblade21/gem-portfolio
+repo_name: gem-portfolio
+edit_uri: edit/main/docs/
+copyright: © 2026 宝石笔记 · 内容仅供学习交流，不构成鉴定或投资意见
+
+theme:
+  name: material
+  language: zh
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/weather-night
+        name: 切换到深色模式
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/weather-sunny
+        name: 切换到浅色模式
+  font: false
+  icon:
+    logo: material/diamond-stone
+  favicon: assets/favicon.svg
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - navigation.indexes
+    - search.highlight
+    - toc.follow
+    - content.action.edit
+
+not_in_nav: |
+  /custom-domain.md
+
+plugins:
+  - search:
+      lang:
+        - zh
+        - en
+
+markdown_extensions:
+  - tables
+  - toc:
+      permalink: true
+  - attr_list
+  - md_in_html
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+nav:
+  - 首页: index.md
+  - 蓝宝石:
+      - sapphire/index.md
+      - 市场与货源调研: sapphire/market.md
+      - 瑕疵辨识图鉴: sapphire/inclusions.md
+  - 工具:
+      - 显微镜选购: tools/microscope.md
+  - 关于: about.md
