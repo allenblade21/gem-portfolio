@@ -10,6 +10,12 @@ hide:
 
 <div class="grid cards" markdown>
 
+-   :material-view-dashboard-outline: **[宝石知识汇总](knowledge.md)**
+
+    ---
+
+    按宝石、鉴定、市场和 AI 四个主题整理的卡片式速查页。
+
 -   :material-chart-line: **[蓝宝石市场与货源调研](sapphire/market.md)**
 
     ---

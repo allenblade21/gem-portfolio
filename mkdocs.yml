@@ -64,6 +64,7 @@ markdown_extensions:
 
 nav:
   - 首页: index.md
+  - 知识汇总: knowledge.md
   - 蓝宝石:
       - sapphire/index.md
       - 市场与货源调研: sapphire/market.md
