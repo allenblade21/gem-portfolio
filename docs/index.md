@@ -28,6 +28,12 @@ hide:
 
     七类常见内含物、表面瑕疵，以及加热、合成和其他处理留下的痕迹，配示意图和速查表。
 
+-   :material-ring: **[男士蓝宝石戒指设计图解](design/mens-sapphire-rings.md)**
+
+    ---
+
+    六个设计学基础理念，蓝色和绿色蓝宝石怎么配金属、怎么镶，配 3D 对比图。
+
 -   :material-microscope: **[宝石显微镜选购](tools/microscope.md)**
 
     ---
